@@ -1401,3 +1401,8 @@
 
 - [心落ち着かね。](https://github.com/htvoffcial/htvoffcial/discussions/424)
   - これが人生ってもんなのだろう“…”
+
+## 2026-12-03
+
+- [いやほんと期末やばいって](https://github.com/htvoffcial/htvoffcial/discussions/426)
+  - 初日の科目が暗記科目すぎて昇華“…”
