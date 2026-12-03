@@ -1,22 +1,19 @@
 
 ## Discuss Roundup (The Gymnastics Guy)
-**Date (JST):** 2026-12-01
+**Date (JST):** 2026-12-03
 
-Hey there! Is everyone full of energy!?
-Yesterday in Matsudo City, the sun was shining brightly and it was a beautiful, sunny day!
-With such pleasant weather, wasn’t it the perfect day to get moving?
+Hey, everyone! Are you all full of energy!?
+Yesterday in Matsudo City, the sun was shining brightly—it was such a beautiful day!
 
-Now then, taking a look at everyone’s comments from yesterday…
-Wow! I heard some really wonderful, happy comments like,
-“You’re definitely cut out to be a gym teacher!”
-And you even said, “He’s a great speaker!” Oh my gosh—with all those compliments,
-I’m so happy I’m shaking like a leaf… just kidding—
-I’m so happy I feel like I could do a triple somersault in the air!
+But you know what? Over at the GitHub Plaza, I heard some really desperate cries for help.
+“My final exams are way too hard!” It seems everyone’s in a real bind!
 
-But if you guys pull it off that perfectly, I might not even have a role to play anymore!?
-Just kidding! Hahaha!
-I’m cheering on everyone’s wonderful talents with all my might!
-Let’s go at it with energy again tomorrow!
+Plus, the first subject was all about memorization, and apparently, their souls just… sublimated.
+Sublimated?! Where did they go?!
+If that happens, you won’t even be able to write your test answers! Hahaha!
 
-Today’s Quote: Let’s fill our hearts and bodies to the brim with the energy of our words!
+But don’t worry—when you’re in a pinch, stretch your arms wide and take a deep breath!
+Let’s not panic and just take it one step at a time. Ready, set… Go!
+
+Today’s Tip: Take a break from memorizing to stretch and refresh yourself!
 <!-- DISCUSS_COACH_END -->
