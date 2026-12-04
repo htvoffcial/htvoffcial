@@ -1406,3 +1406,10 @@
 
 - [いやほんと期末やばいって](https://github.com/htvoffcial/htvoffcial/discussions/426)
   - 初日の科目が暗記科目すぎて昇華“…”
+
+## 2026-12-04
+
+- [大東亜共栄圏っていい語感](https://github.com/htvoffcial/htvoffcial/discussions/429)
+  - 特段、政治的立場を示すことはないが、リズム感がいいよね。カチッとした感じ“…”
+- [特に、放課後の大変な買い食いはやばい](https://github.com/htvoffcial/htvoffcial/discussions/427)
+  - 特に、放課後の大変な買い食いはやばい。でも、ご飯の嬉しい黒板を見ると聞き返すっぽい。“…”
