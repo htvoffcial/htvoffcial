@@ -1423,3 +1423,8 @@
 
 - [明日は晴れて欲しいな](https://github.com/htvoffcial/htvoffcial/discussions/433)
   - 今週からずっと雨らしいよ。がっこういくのたいへんやな“…”
+
+## 2026-12-07
+
+- [いよいよ難教科3連単くるぞ！](https://github.com/htvoffcial/htvoffcial/discussions/435)
+  - さあ備えろ！！“…”
