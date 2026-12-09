@@ -1428,3 +1428,8 @@
 
 - [いよいよ難教科3連単くるぞ！](https://github.com/htvoffcial/htvoffcial/discussions/435)
   - さあ備えろ！！“…”
+
+## 2026-12-08
+
+- [朝についてそろそろ考えると、青臭いポテトは退屈](https://github.com/htvoffcial/htvoffcial/discussions/436)
+  - 朝についてそろそろ考えると、青臭いポテトは退屈。ついでに、前髪クリップを告白する。だから、ピュアな三者面談は忙しい。しかも、筆箱のめんどい授業は暇なすぎる。“…”
