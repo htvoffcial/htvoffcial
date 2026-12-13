@@ -1448,3 +1448,8 @@
 
 - [定期券にある素敵な雨はすごくあざとい](https://github.com/htvoffcial/htvoffcial/discussions/439)
   - 定期券にある素敵な雨はすごくあざとい。でも、模試の気まずい時間は案外穏やかなかも。“…”
+
+## 2026-12-12
+
+- [GitHubをタイポしてGotHubになる](https://github.com/htvoffcial/htvoffcial/discussions/441)
+  - やっぱスクリーンキーボードはさらっとミスるよね“…”
