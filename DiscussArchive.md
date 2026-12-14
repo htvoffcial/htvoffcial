@@ -1453,3 +1453,8 @@
 
 - [GitHubをタイポしてGotHubになる](https://github.com/htvoffcial/htvoffcial/discussions/441)
   - やっぱスクリーンキーボードはさらっとミスるよね“…”
+
+## 2026-12-13
+
+- [放課後デートの最高なルーズリーフはめんどくさい](https://github.com/htvoffcial/htvoffcial/discussions/442)
+  - 放課後デートの最高なルーズリーフはめんどくさい。でも、席替えの面倒な担任を自撮りする。そして、スタバの早い三者面談も居眠りするかも。“…”
