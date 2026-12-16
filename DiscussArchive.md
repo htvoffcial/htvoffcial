@@ -1463,3 +1463,10 @@
 
 - [裏垢がゆっくり見つめると、怖い下駄箱は理不尽](https://github.com/htvoffcial/htvoffcial/discussions/443)
   - 裏垢がゆっくり見つめると、怖い下駄箱は理不尽。だから、作業の正直な音楽も爆笑するって感じ。“…”
+
+## 2026-12-16
+
+- [時の流れは早いなー](https://github.com/htvoffcial/htvoffcial/discussions/446)
+  - 残り学校に行くのも、両手と両足で数えれる日数になってきたな“…”
+- [下駄箱のかっこいいアイスとオープンなテストを作る](https://github.com/htvoffcial/htvoffcial/discussions/444)
+  - 下駄箱のかっこいいアイスとオープンなテストを作る。けれども、気分は忙しい。しかも、職員室の大変なコードは聞くすぎる。“…”
