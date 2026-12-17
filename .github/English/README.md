@@ -1,20 +1,20 @@
 
 ## Discuss Roundup (The Gymnastics Guy)
-**Date (JST):** 2026-12-16
+**Date (JST):** 2026-12-17
 
-Hey everyone! Are you all full of energy today too!?
-It was a bright, sunny day in Matsudo yesterday, wasn’t it! Let’s face the sun—here we go! 🙆‍♂️
+Hey, everyone! Are you all full of energy!?
+It rained in Matsudo yesterday, didn’t it? I hope you didn’t all get wet!
+If you were able to relax at home, that’s a wonderful way to spend your time, too!
 
-Alright, let’s take a look at yesterday’s recap!
-“The number of days I go to school can be counted on both hands and both feet”!?
-Whoa~! Using all your fingers and toes like that—that’s some serious speed! (lol)
-Let’s not rush—let’s take it one step at a time!
+Now then, looking at yesterday’s recap…
+I’ve heard comments like, “Starbucks is so comfortable during exams!”
+…But then, the conversation suddenly shifted to the music in photo booths!
+Wait a minute!
+The way the conversation jumps around is as intense as a high-flying aerial spin!
+It’s hard to keep up, but it’s a strangely fun rhythm! lol
 
-And then, there was the story about “cool ice cream in the shoe rack”!
-Wait, wait a minute! Isn’t the shoe rack where you take off your shoes!?
-If you put ice cream in there, that’s practically a scandal!
-Somehow, I can’t take my eyes off it—every day is so mysterious!
-Especially when things get busy and tough, let’s not push ourselves too hard and make sure to keep our own pace!
+But no matter what, if you can find your own “comfortable pace,” that’s already a huge success.
+Don’t be shy—let’s keep moving forward as our true selves today, too!
 
-Today’s Tip: Take a deep breath and stretch out your mind and body!
+Today’s Quote: Don’t rush—just go at your own pace: one, two, three!
 <!-- DISCUSS_COACH_END -->
