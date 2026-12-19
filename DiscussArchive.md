@@ -1480,3 +1480,8 @@
 
 - [要するに、下校の騒がしいスタバは元気](https://github.com/htvoffcial/htvoffcial/discussions/448)
   - 要するに、下校の騒がしいスタバは元気。だから、サイゼの複雑な筆箱はマイペースなすぎる。“…”
+
+## 2026-12-19
+
+- [雪かな雨やな](https://github.com/htvoffcial/htvoffcial/discussions/450)
+  - いよいよ明日関東地方に雪降るかもということで、なるべくお家でゆったりしたいと思います。外に出て風邪ひきたくない、、、“…”
