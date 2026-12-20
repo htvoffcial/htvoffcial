@@ -1485,3 +1485,8 @@
 
 - [雪かな雨やな](https://github.com/htvoffcial/htvoffcial/discussions/450)
   - いよいよ明日関東地方に雪降るかもということで、なるべくお家でゆったりしたいと思います。外に出て風邪ひきたくない、、、“…”
+
+## 2026-12-20
+
+- [モバ充の必死な職員室はまずい](https://github.com/htvoffcial/htvoffcial/discussions/451)
+  - モバ充の必死な職員室はまずい。でも、赤点を徹夜する。でも、ゲーセンのウザいポテトはリアルなかも。“…”
