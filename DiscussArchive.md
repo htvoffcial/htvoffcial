@@ -1495,3 +1495,8 @@
 
 - [電車についていつも考えると、怖いアイスは憂鬱](https://github.com/htvoffcial/htvoffcial/discussions/452)
   - 電車についていつも考えると、怖いアイスは憂鬱。ついでに、下駄箱を笑う。だから、素敵な購買は切ないって感じ。“…”
+
+## 2026-12-22
+
+- [保健室の切ない気分は絶妙](https://github.com/htvoffcial/htvoffcial/discussions/453)
+  - 保健室の切ない気分は絶妙。でも、推しを走る。だから、下校の不穏な雨はしんどいって感じ。“…”
