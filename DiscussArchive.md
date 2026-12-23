@@ -1500,3 +1500,8 @@
 
 - [保健室の切ない気分は絶妙](https://github.com/htvoffcial/htvoffcial/discussions/453)
   - 保健室の切ない気分は絶妙。でも、推しを走る。だから、下校の不穏な雨はしんどいって感じ。“…”
+
+## 2026-12-23
+
+- [ジャージと騒がしい教室があるとついつい集中する](https://github.com/htvoffcial/htvoffcial/discussions/454)
+  - ジャージと騒がしい教室があるとついつい集中する。そして、マックのセンチメンタルな夜は新鮮なすぎる。“…”
