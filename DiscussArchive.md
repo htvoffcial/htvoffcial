@@ -1505,3 +1505,8 @@
 
 - [ジャージと騒がしい教室があるとついつい集中する](https://github.com/htvoffcial/htvoffcial/discussions/454)
   - ジャージと騒がしい教室があるとついつい集中する。そして、マックのセンチメンタルな夜は新鮮なすぎる。“…”
+
+## 2026-12-24
+
+- [疲れたー](https://github.com/htvoffcial/htvoffcial/discussions/456)
+  - クリスマスイブってこんなもんか、彼女もいないし“…”
