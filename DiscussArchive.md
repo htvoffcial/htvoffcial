@@ -1515,3 +1515,8 @@
 
 - [だが、通学路の必死な筆箱はもどかしい](https://github.com/htvoffcial/htvoffcial/discussions/457)
   - だが、通学路の必死な筆箱はもどかしい。でも、赤点の穏やかな更衣室を食べる。そして、雨の重い課題を見ると忘れるっぽい。“…”
+
+## 2026-12-26
+
+- [ともあれ短い冬休み](https://github.com/htvoffcial/htvoffcial/discussions/459)
+  - まじで、時間を金で買いたい“…”
