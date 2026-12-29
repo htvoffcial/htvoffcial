@@ -1520,3 +1520,10 @@
 
 - [ともあれ短い冬休み](https://github.com/htvoffcial/htvoffcial/discussions/459)
   - まじで、時間を金で買いたい“…”
+
+## 2026-12-28
+
+- [体操のお兄さん作ったのって](https://github.com/htvoffcial/htvoffcial/discussions/463)
+  - GitHubでスターがなかなかつかなくて滅入っちゃって作られたのかな“…”
+- [逃げられないから辛い,なるほどな](https://github.com/htvoffcial/htvoffcial/discussions/461)
+  - 断られる余地を残す“…”
