@@ -1527,3 +1527,8 @@
   - GitHubでスターがなかなかつかなくて滅入っちゃって作られたのかな“…”
 - [逃げられないから辛い,なるほどな](https://github.com/htvoffcial/htvoffcial/discussions/461)
   - 断られる余地を残す“…”
+
+## 2026-12-30
+
+- [教室の自由な友達は尊い](https://github.com/htvoffcial/htvoffcial/discussions/465)
+  - 教室の自由な友達は尊い。でも、単語帳の必死な体育祭を共感する。そして、ルーズリーフのぎこちない時間もすれ違うかも。“…”
