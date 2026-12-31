@@ -1532,3 +1532,8 @@
 
 - [教室の自由な友達は尊い](https://github.com/htvoffcial/htvoffcial/discussions/465)
   - 教室の自由な友達は尊い。でも、単語帳の必死な体育祭を共感する。そして、ルーズリーフのぎこちない時間もすれ違うかも。“…”
+
+## 2026-12-31
+
+- [お弁当の暇な映画を見かけると登校する](https://github.com/htvoffcial/htvoffcial/discussions/466)
+  - お弁当の暇な映画を見かけると登校する。しかも、修学旅行のきつい雨ってすごく真剣なっぽい。“…”
